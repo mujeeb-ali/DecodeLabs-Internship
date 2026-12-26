@@ -1,6 +1,21 @@
+<img src=".github/readme-banner.svg" width="100%" alt="DecodeLabs · Python, Tkinter, Cybersecurity">
+
 # DecodeLabs · Cybersecurity internship
 
 This repository collects my weekly cybersecurity exercises, project reports and a desktop checklist. The reports explain the assignments, while the Python files show the implementations.
+
+## Try the checklist
+
+Using fictional data, compare the findings for two different password lengths while keeping the other answers fixed. The score reflects the answers entered in the form.
+
+```mermaid
+flowchart LR
+A[Form inputs] --> B[Checklist rules]
+B --> C[Findings]
+B --> D[Score]
+C --> E[Results panel]
+D --> E
+```
 
 ## Project index
 
